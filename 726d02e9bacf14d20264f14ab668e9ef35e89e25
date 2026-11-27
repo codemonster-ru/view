@@ -1,0 +1,1 @@
+Add View::addNamespace() method to register namespaced view directories like 'admin::dashboard'
